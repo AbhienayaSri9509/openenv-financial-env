@@ -15,3 +15,10 @@ httpx>=0.24.0
 
 # OpenEnv validation (optional, for local testing)
 # openenv-core>=0.1.0
+
+fastapi
+uvicorn
+pydantic
+openai
+openenv-core
+python-dotenv
