@@ -40,4 +40,5 @@ HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
     CMD curl -f http://localhost:7860/health || exit 1
 
 # Default command - run the API server
-CMD ["python", "server.py"]
+# CMD ["python", "server.py"]
+CMD ["python", "inference.py"]
