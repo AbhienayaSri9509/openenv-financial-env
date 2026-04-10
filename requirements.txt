@@ -1,0 +1,17 @@
+# Financial Decision Assistant Environment
+# Python dependencies
+
+# Core
+pydantic>=2.0.0
+openai>=1.0.0
+
+# Web server
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# Utilities
+python-dotenv>=1.0.0
+httpx>=0.24.0
+
+# OpenEnv validation (optional, for local testing)
+# openenv-core>=0.1.0
